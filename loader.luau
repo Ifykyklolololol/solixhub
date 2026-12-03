@@ -155,17 +155,12 @@ end
 
 local GameList = {
 	-- Normal Games
-	["10771997908"] = { Id = "bab92ead754b2d2e", Keyless = false }, -- +1 Spider Arm
 	["578392296"] = { Id = "9c36af272e9edcab", Keyless = false }, -- ABA
-	["10770933473"] = { Id = "570960567ae9ee68", Keyless = false }, -- Anime Eyes
-	["10512942223"] = { Id = "578395010f8c4716", Keyless = false }, -- Anime Zero
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Keyless = false }, -- Blox Fruits
 	["1946714362"] = { Id = "2f231342cca70549", Keyless = false }, -- Bloodlines
-	["10769957062"] = { Id = "f7a5694f13d13f89", Keyless = false }, -- Bug Evolution
 	["10767386157"] = { Id = "22068f1924bfbd48", Keyless = false }, -- Chop A Forest
-	["10767634248"] = { Id = "41dd482b4e67a744", Keyless = false }, -- Firefighting Sim
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
 	["1451439645"] = { Id = "0175e216221387f8", Keyless = false }, -- King Legacy
 	["66654135"] = { Id = "e45bba6c0dc08fad", Keyless = false }, -- Murder Mystery 2
@@ -173,7 +168,6 @@ local GameList = {
 	["6035872082"] = { Id = "9d318b57c43ebd9d", Keyless = false }, -- Rivals
 	["7219654364"] = { Id = "b056f96b43a4a4e2", Keyless = false }, -- Sheriff VS Murderer
 	["1511883870"] = { Id = "5ac16739ff2ef735", Keyless = false }, -- Shindo Life
-	["5595353122"] = { Id = "d7305ba1bbb3bd7b", Keyless = false }, -- Slayers 2
 	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = false }, -- STAND OUT
 	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Keyless = false }, -- Steal An Egg
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
