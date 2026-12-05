@@ -168,7 +168,7 @@ local GameList = {
 	["6035872082"] = { Id = "9d318b57c43ebd9d", Keyless = false }, -- Rivals
 	["7219654364"] = { Id = "b056f96b43a4a4e2", Keyless = false }, -- Sheriff VS Murderer
 	["1511883870"] = { Id = "5ac16739ff2ef735", Keyless = false }, -- Shindo Life
-	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = false }, -- STAND OUT
+	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = true }, -- STAND OUT
 	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Keyless = false }, -- Steal An Egg
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
 
