@@ -156,11 +156,10 @@ end
 local GameList = {
 	-- Normal Games
 	["578392296"] = { Id = "9c36af272e9edcab", Keyless = false }, -- ABA
-	["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = true }, -- Anime Pixel Legends
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
-	["1946714362"] = { Id = "2f231342cca70549", Keyless = false }, -- Bloodlines
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Keyless = false }, -- Blox Fruits
+	["1946714362"] = { Id = "2f231342cca70549", Keyless = false }, -- Bloodlines
 	["10767386157"] = { Id = "22068f1924bfbd48", Keyless = false }, -- Chop A Forest
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
 	["1451439645"] = { Id = "0175e216221387f8", Keyless = false }, -- King Legacy
@@ -174,27 +173,27 @@ local GameList = {
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
 
 	-- Universal Games
-	["504035427"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Zombie Attack
-	["111958650"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Arsenal
-	["10769552054"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Urban Reload
-	["10769850944"] = { Id = "52eedbdc867c3387", Keyless = false }, -- KOBALT / DROPZONE
-	["73885730"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Prison Life
-	["6765805766"] = { Id = "52eedbdc867c3387", Keyless = false }, -- BlockSpin
-	["5091490171"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Jailbird
-	["4750561026"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Cold War
-	["10767708641"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Pistol Duels
-	["6993600665"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Defusal
-	["10750223358"] = { Id = "52eedbdc867c3387", Keyless = false }, -- ZHD
-	["5000084391"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Decay
-	["1281592938"] = { Id = "52eedbdc867c3387", Keyless = false }, -- ENTRENCHED
-	["8468366390"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Infected Lands
-	["3021395192"] = { Id = "52eedbdc867c3387", Keyless = false }, -- RiotFall
-	["6583326485"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Ground War
-	["5995470825"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Hypershot
 	["9534705677"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Arcade
 	["10138624079"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Arena
-	["9294074907"] = { Id = "52eedbdc867c3387", Keyless = false }, -- [FPS] One Tap
+	["111958650"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Arsenal
+	["6765805766"] = { Id = "52eedbdc867c3387", Keyless = false }, -- BlockSpin
+	["5000084391"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Decay
+	["6993600665"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Defusal
 	["10057403337"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Deagle Arena
+	["4750561026"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Cold War
+	["6583326485"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Ground War
+	["5091490171"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Jailbird
+	["73885730"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Prison Life
+	["10767708641"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Pistol Duels
+	["3021395192"] = { Id = "52eedbdc867c3387", Keyless = false }, -- RiotFall
+	["9294074907"] = { Id = "52eedbdc867c3387", Keyless = false }, -- [FPS] One Tap
+	["1281592938"] = { Id = "52eedbdc867c3387", Keyless = false }, -- ENTRENCHED
+	["8468366390"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Infected Lands
+	["5995470825"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Hypershot
+	["10769850944"] = { Id = "52eedbdc867c3387", Keyless = false }, -- KOBALT / DROPZONE
+	["10769552054"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Urban Reload
+	["10750223358"] = { Id = "52eedbdc867c3387", Keyless = false }, -- ZHD
+	["504035427"] = { Id = "52eedbdc867c3387", Keyless = false }, -- Zombie Attack
 	["7633926880"] = { Id = "52eedbdc867c3387", Keyless = false }, -- BloxStrike
 }
 
