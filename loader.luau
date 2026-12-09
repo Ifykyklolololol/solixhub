@@ -156,7 +156,7 @@ end
 local GameList = {
 	-- Normal Games
 	["578392296"] = { Id = "9c36af272e9edcab", Keyless = false }, -- ABA
-    ["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = true }, -- Anime Pixel Legends
+    ["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = false }, -- Anime Pixel Legends
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Keyless = false }, -- Blox Fruits
