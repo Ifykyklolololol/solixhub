@@ -170,7 +170,7 @@ local GameList = {
 	["7219654364"] = { Id = "b056f96b43a4a4e2", Keyless = false }, -- Sheriff VS Murderer
 	["1511883870"] = { Id = "5ac16739ff2ef735", Keyless = false }, -- Shindo Life
 	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = true }, -- STAND OUT
-    ["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = false }, -- Teamfight Tactics: Spatula Smackdown
+    ["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = true }, -- Teamfight Tactics: Spatula Smackdown
 	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Keyless = false }, -- Steal An Egg
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
 
