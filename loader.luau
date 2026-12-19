@@ -156,7 +156,7 @@ end
 local GameList = {
 	-- Normal Games
 	["578392296"] = { Id = "9c36af272e9edcab", Keyless = false }, -- ABA
-    ["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = false }, -- Anime Pixel Legends
+	["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = false }, -- Anime Pixel Legends
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Keyless = false }, -- Blox Fruits
@@ -166,11 +166,12 @@ local GameList = {
 	["1451439645"] = { Id = "0175e216221387f8", Keyless = false }, -- King Legacy
 	["66654135"] = { Id = "e45bba6c0dc08fad", Keyless = false }, -- Murder Mystery 2
 	["10035204815"] = { Id = "85a577643f806078", Keyless = false }, -- Ride A Pet
+	["10776816185"] = { Id = "98d01352fdc6c5d4", Keyless = true }, -- Road to Area 51
 	["6035872082"] = { Id = "9d318b57c43ebd9d", Keyless = false }, -- Rivals
 	["7219654364"] = { Id = "b056f96b43a4a4e2", Keyless = false }, -- Sheriff VS Murderer
 	["1511883870"] = { Id = "5ac16739ff2ef735", Keyless = false }, -- Shindo Life
 	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = false }, -- STAND OUT
-    ["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = true }, -- Teamfight Tactics: Spatula Smackdown
+	["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = true }, -- Teamfight Tactics: Spatula Smackdown
 	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Keyless = false }, -- Steal An Egg
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
 
