@@ -155,6 +155,9 @@ end
 
 local GameList = {
 	-- Normal Games
+	-- Free = id of the keyless PolSec script. Games with it start without a key,
+	-- and Id (the paid script) starts instead once the player has a Solix Plus key:
+	-- ["578392296"] = { Id = "<paid script>", Free = "<keyless script>" },
 	["578392296"] = { Id = "9c36af272e9edcab", Keyless = false }, -- ABA
 	["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = false }, -- Anime Pixel Legends
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
@@ -163,7 +166,7 @@ local GameList = {
 	["1946714362"] = { Id = "2f231342cca70549", Keyless = false }, -- Bloodlines
 	["10767386157"] = { Id = "22068f1924bfbd48", Keyless = false }, -- Chop A Forest
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
-	["1451439645"] = { Id = "0175e216221387f8", Keyless = false }, -- King Legacy
+	["1451439645"] = { Id = "0175e216221387f8", Free = "c59306e1e7afe168", Keyless = false }, -- King Legacy
 	["66654135"] = { Id = "e45bba6c0dc08fad", Keyless = false }, -- Murder Mystery 2
 	["10035204815"] = { Id = "85a577643f806078", Keyless = false }, -- Ride A Pet
 	["10776816185"] = { Id = "98d01352fdc6c5d4", Keyless = true }, -- Road to Area 51
@@ -878,7 +881,8 @@ local function GetSDK()
 	return SDK
 end
 
-local LoaderUrl = LoaderBaseUrl .. "/" .. ProjectId .. "/" .. ScriptId
+-- The keyless script accepts any key, so the Home page checks new keys against the paid one.
+getgenv().solix_plus_script_id = GameConfig.Free and ScriptId or nil
 
 local function ReadJson(Input)
 	if not isfile
@@ -1008,8 +1012,8 @@ local function ApplyKey(Input1, Input2)
 	SaveKey(Input1, Input2)
 end
 
-local function PrepareGame()
-	local Source = game:HttpGet(LoaderUrl)
+local function PrepareGame(Id)
+	local Source = game:HttpGet(LoaderBaseUrl .. "/" .. ProjectId .. "/" .. (Id or ScriptId))
 
 	local Chunk, Error = loadstring(Source)
 	assert(Chunk, Error)
@@ -1145,6 +1149,40 @@ local function IsPlaceholderKey(Input)
 	return Value == "" or Value == "trial" or Value == "trail"
 end
 
+-- Only ad system keys are free, the website marks them in the note. Every other working key opens Plus.
+local function IsPlusKey(Data)
+	local Note = type(Data.Note) == "string" and Data.Note:gsub("^%s+", ""):gsub("%s+$", ""):lower() or ""
+
+	for _, Mark in {"solix-free", "solix-ads", "free-ads", "keysystem"} do
+		if string.find(Note, Mark, 1, true) then
+			return false
+		end
+	end
+
+	return not Data.AdKey
+end
+
+local function LoadFree()
+	script_key = "trail"
+	getgenv().script_key = "trail"
+	getgenv().polsec_script_id = GameConfig.Free
+
+	for _, Name in {"key", "PolSec_Note", "PolSec_Key_Note", "PolSec_Expiry", "PolSec_UserId", "PolSec_Discord_Id", "key_expire", "key_note"} do
+		getgenv()[Name] = nil
+	end
+
+	local Loaded, Error = pcall(function()
+		PrepareGame(GameConfig.Free)()
+	end)
+
+	if not Loaded then
+		warn("[Solix Hub] Script failed: " .. tostring(Error))
+		Notify({Description = "Script failed to start. Run Solix again.", Duration = 5})
+	elseif #Notifications == 0 then
+		Cleanup()
+	end
+end
+
 local SavedKey = LoadSavedKey()
 
 local InitialKey = getgenv().script_key
@@ -1155,6 +1193,49 @@ end
 
 if IsPlaceholderKey(InitialKey) then
 	InitialKey = SavedKey
+end
+
+if GameConfig.Free then
+	if IsPlaceholderKey(InitialKey) then
+		LoadFree()
+		return
+	end
+
+	local Valid, Data, NormalizedKey, Status = CheckKey(InitialKey)
+
+	if Valid and IsPlusKey(Data) then
+		ApplyKey(NormalizedKey, Data)
+		ReportFirstGame(NormalizedKey)
+
+		local Loaded, Error = pcall(LoadGame)
+
+		if Loaded then
+			Cleanup()
+		else
+			warn("[Solix Hub] Script failed: " .. tostring(Error))
+			Notify({Description = "Script failed to start. Run Solix again.", Duration = 5})
+		end
+
+		return
+	end
+
+	if Valid then
+		ReportFirstGame(NormalizedKey)
+	elseif Status == "network_error" or Status == "rate_limited" then
+		Notify({Description = "Couldn't check your key, so the free version is starting. Run Solix again to use Solix Plus.", Duration = 8})
+	else
+		Notify({Title = "Starting the free version", Description = Data, Duration = 8})
+
+		-- Keys that only need a device reset stay saved.
+		if InitialKey == SavedKey
+			and (Status == "key_expired" or Status == "key_invalid" or Status == "key_incorrect" or Status == "invalid_key")
+		then
+			DeleteFile(Config.KeyFile)
+		end
+	end
+
+	LoadFree()
+	return
 end
 
 if not IsPlaceholderKey(InitialKey) then
