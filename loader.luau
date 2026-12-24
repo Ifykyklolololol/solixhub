@@ -153,58 +153,58 @@ local function CacheFont(Input1, Input2)
 	writefile(Directory .. "/Fonts/" .. Input1 .. ".font", HttpService:JSONEncode(Family))
 end
 
-local KeylessProject = "f6d8a1fa2dfe8488" -- PolSec project "Solix Keyless"
+local KeylessProject = "f6d8a1fa2dfe8488" -- PolSec project "Solix Keyless", every Free script is in it
 
 local GameList = {
 	-- Normal Games
-	-- Free = id of the keyless PolSec script. Games with it start without a key,
-	-- and Id (the paid script) starts instead once the player has a Solix Plus key:
-	-- ["578392296"] = { Id = "<paid script>", Free = "<keyless script>" },
-	-- Add FreeProject = KeylessProject when the keyless script is in the "Solix Keyless" project.
-	["578392296"] = { Id = "9c36af272e9edcab", Free = "b786825fa4935b94", FreeProject = KeylessProject, Keyless = false }, -- ABA
+	-- Id = script in the "Solix Plus" project, it needs a key.
+	-- Free = script in the "Solix Keyless" project. Games with it start without a key,
+	-- and Id starts instead once the player has a Plus key:
+	-- ["578392296"] = { Id = "<Plus script>", Free = "<keyless script>" },
+	["578392296"] = { Id = "9c36af272e9edcab", Free = "b786825fa4935b94", Keyless = false }, -- ABA
 	["10774764208"] = { Id = "151b5e41f1681ba8", Keyless = false }, -- Anime Pixel Legends
 	["4658598196"] = { Id = "086646721d0da59e", Keyless = false }, -- Attack on Titan Revolution
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Keyless = false }, -- Blox Fruits
-	["1946714362"] = { Id = "2f231342cca70549", Free = "10f53fedc5a59b44", FreeProject = KeylessProject, Keyless = false }, -- Bloodlines
-	["10767386157"] = { Id = "22068f1924bfbd48", Free = "4af56eb42423f566", FreeProject = KeylessProject, Keyless = false }, -- Chop A Forest
+	["1946714362"] = { Id = "2f231342cca70549", Free = "10f53fedc5a59b44", Keyless = false }, -- Bloodlines
+	["10767386157"] = { Id = "22068f1924bfbd48", Free = "4af56eb42423f566", Keyless = false }, -- Chop A Forest
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
-	["1451439645"] = { Id = "0175e216221387f8", Free = "c59306e1e7afe168", Keyless = false }, -- King Legacy
-	["66654135"] = { Id = "e45bba6c0dc08fad", Free = "fc2c80fa85e95d6f", FreeProject = KeylessProject, Keyless = false }, -- Murder Mystery 2
+	["1451439645"] = { Id = "0175e216221387f8", Free = "99929d4ab43f8ea3", Keyless = false }, -- King Legacy
+	["66654135"] = { Id = "e45bba6c0dc08fad", Free = "fc2c80fa85e95d6f", Keyless = false }, -- Murder Mystery 2
 	["10035204815"] = { Id = "85a577643f806078", Keyless = false }, -- Ride A Pet
-	["10776816185"] = { Id = "98d01352fdc6c5d4", Keyless = true }, -- Road to Area 51
+	["10776816185"] = { Id = "98d01352fdc6c5d4", Keyless = true }, -- Road to Area 51, no Plus version yet
 	["6035872082"] = { Id = "9d318b57c43ebd9d", Keyless = false }, -- Rivals
-	["7219654364"] = { Id = "b056f96b43a4a4e2", Free = "0cb5638a100ec98f", Keyless = false }, -- Sheriff VS Murderer
-	["1511883870"] = { Id = "5ac16739ff2ef735", Free = "95499134f3f6eb0b", Keyless = false }, -- Shindo Life
-	["10773435967"] = { Id = "4ac66a9dcec96f3e", Keyless = true }, -- Shinobi Origins
+	["7219654364"] = { Id = "b056f96b43a4a4e2", Free = "5192930f84261118", Keyless = false }, -- Sheriff VS Murderer
+	["1511883870"] = { Id = "5ac16739ff2ef735", Free = "2aefc5134397a183", Keyless = false }, -- Shindo Life
+	["10773435967"] = { Id = "4ac66a9dcec96f3e", Keyless = true }, -- Shinobi Origins, no Plus version yet
 	["8172250815"] = { Id = "7c60f067f2d65107", Keyless = false }, -- STAND OUT
-	["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = true }, -- Teamfight Tactics: Spatula Smackdown
-	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Free = "3d53af9f249bad30", FreeProject = KeylessProject, Keyless = false }, -- Steal An Egg
+	["8855122904"] = { Id = "2f5d7686e6228ab9", Keyless = true }, -- Teamfight Tactics: Spatula Smackdown, no Plus version yet
+	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Free = "3d53af9f249bad30", Keyless = false }, -- Steal An Egg
 	["7174773198"] = { Id = "1a0dbcb0cbb0b955", Keyless = false }, -- Vox Seas
 
 	-- Universal Games
-	["9534705677"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Arcade
-	["10138624079"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Arena
-	["111958650"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Arsenal
-	["6765805766"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- BlockSpin
-	["5000084391"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Decay
-	["6993600665"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Defusal
-	["10057403337"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Deagle Arena
-	["4750561026"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Cold War
-	["6583326485"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Ground War
-	["5091490171"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Jailbird
-	["73885730"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Prison Life
-	["10767708641"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Pistol Duels
-	["3021395192"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- RiotFall
-	["9294074907"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- [FPS] One Tap
-	["1281592938"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- ENTRENCHED
-	["8468366390"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Infected Lands
-	["5995470825"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Hypershot
-	["10769850944"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- KOBALT / DROPZONE
-	["10769552054"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Urban Reload
-	["10750223358"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- ZHD
-	["504035427"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- Zombie Attack
-	["7633926880"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", FreeProject = KeylessProject, Keyless = false }, -- BloxStrike
+	["9534705677"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Arcade
+	["10138624079"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Arena
+	["111958650"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Arsenal
+	["6765805766"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- BlockSpin
+	["5000084391"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Decay
+	["6993600665"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Defusal
+	["10057403337"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Deagle Arena
+	["4750561026"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Cold War
+	["6583326485"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Ground War
+	["5091490171"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Jailbird
+	["73885730"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Prison Life
+	["10767708641"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Pistol Duels
+	["3021395192"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- RiotFall
+	["9294074907"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- [FPS] One Tap
+	["1281592938"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- ENTRENCHED
+	["8468366390"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Infected Lands
+	["5995470825"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Hypershot
+	["10769850944"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- KOBALT / DROPZONE
+	["10769552054"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Urban Reload
+	["10750223358"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- ZHD
+	["504035427"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- Zombie Attack
+	["7633926880"] = { Id = "52eedbdc867c3387", Free = "15a0b2545309824e", Keyless = false }, -- BloxStrike
 }
 
 local SdkUrl = "https://api.polsec.net/sdk"
@@ -214,7 +214,7 @@ local Config = {
 	DiscordUrl = "https://discord.gg/solixhub",
 	KeyFile = "solixhub/polsec/license.key.json",
 	KeyUrl = "https://solixhub.com/free/get-key",
-	ProjectId = "7d45ec1510769529",
+	ProjectId = "7d45ec1510769529", -- PolSec project "Solix Plus", every Id script is in it
 	ShopUrl = "https://solixhub.com/free",
 }
 
@@ -1175,7 +1175,7 @@ local function LoadFree()
 	end
 
 	local Loaded, Error = pcall(function()
-		PrepareGame(GameConfig.Free, GameConfig.FreeProject)()
+		PrepareGame(GameConfig.Free, KeylessProject)()
 	end)
 
 	if not Loaded then
