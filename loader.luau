@@ -157,7 +157,7 @@ local KeylessProject = "f6d8a1fa2dfe8488" -- PolSec project "Solix Keyless", eve
 
 local GameList = {
 	-- Normal Games
-	-- Id = script in the "Solix Plus" project, it needs a key.
+	-- Id = script in the "Solix Free" project. That one holds the Plus scripts, they need a key.
 	-- Free = script in the "Solix Keyless" project. Games with it start without a key,
 	-- and Id starts instead once the player has a Plus key:
 	-- ["578392296"] = { Id = "<Plus script>", Free = "<keyless script>" },
@@ -214,7 +214,7 @@ local Config = {
 	DiscordUrl = "https://discord.gg/solixhub",
 	KeyFile = "solixhub/polsec/license.key.json",
 	KeyUrl = "https://solixhub.com/free/get-key",
-	ProjectId = "7d45ec1510769529", -- PolSec project "Solix Plus", every Id script is in it
+	ProjectId = "7d45ec1510769529", -- PolSec project "Solix Free", every Id script is in it
 	ShopUrl = "https://solixhub.com/free",
 }
 
