@@ -168,10 +168,13 @@ local GameList = {
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Free = "dcb3340c6c1dff26", Keyless = false }, -- Blox Fruits
 	["1946714362"] = { Id = "2f231342cca70549", Free = "10f53fedc5a59b44", Keyless = false }, -- Bloodlines
 	["10767386157"] = { Id = "22068f1924bfbd48", Free = "4af56eb42423f566", Keyless = false }, -- Chop A Forest
+	["10787596341"] = { Id = "090ae251f494564b", Free = "3c2b9aea4b004479", Keyless = false }, -- Five Nights TD Legacy
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
+	["10772623146"] = { Id = "0c65da70cefa803e", Free = "fd394363dc0d8002", Keyless = false }, -- Heaven Incremental
 	["1451439645"] = { Id = "0175e216221387f8", Free = "99929d4ab43f8ea3", Keyless = false }, -- King Legacy
 	["6535529053"] = { Id = "8a256650ad9e90e5", Free = "775ac50cac6c5931", Keyless = false }, -- Meme Defense
 	["66654135"] = { Id = "e45bba6c0dc08fad", Free = "fc2c80fa85e95d6f", Keyless = false }, -- Murder Mystery 2
+	["10780237328"] = { Id = "098794b0336068b9", Free = "d791b8fd165da897", Keyless = false }, -- Reverse Tower Defense
 	["10035204815"] = { Id = "85a577643f806078", Keyless = false }, -- Ride A Pet
 	["10776816185"] = { Id = "98d01352fdc6c5d4", Free = "5758d4391ae9fa1a", Keyless = false }, -- Road to Area 51
 	["6035872082"] = { Id = "9d318b57c43ebd9d", Keyless = false }, -- Rivals
