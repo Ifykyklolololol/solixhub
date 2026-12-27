@@ -174,6 +174,7 @@ local GameList = {
 	["1451439645"] = { Id = "0175e216221387f8", Free = "99929d4ab43f8ea3", Keyless = false }, -- King Legacy
 	["6535529053"] = { Id = "8a256650ad9e90e5", Free = "775ac50cac6c5931", Keyless = false }, -- Meme Defense
 	["66654135"] = { Id = "e45bba6c0dc08fad", Free = "fc2c80fa85e95d6f", Keyless = false }, -- Murder Mystery 2
+	["10768372261"] = { Id = "f7b53bccbaa74a7a", Free = "c3aac9d0cce3158d", Keyless = false }, -- Patrol Sim
 	["10780237328"] = { Id = "098794b0336068b9", Free = "d791b8fd165da897", Keyless = false }, -- Reverse Tower Defense
 	["10035204815"] = { Id = "85a577643f806078", Keyless = false }, -- Ride A Pet
 	["10776816185"] = { Id = "98d01352fdc6c5d4", Free = "5758d4391ae9fa1a", Keyless = false }, -- Road to Area 51
