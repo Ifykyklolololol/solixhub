@@ -181,6 +181,7 @@ local GameList = {
 	["7219654364"] = { Id = "b056f96b43a4a4e2", Free = "5192930f84261118", Keyless = false }, -- Sheriff VS Murderer
 	["1511883870"] = { Id = "5ac16739ff2ef735", Free = "2aefc5134397a183", Keyless = false }, -- Shindo Life
 	["10773435967"] = { Id = "4ac66a9dcec96f3e", Free = "be2bbb1121c38c0c", Keyless = false }, -- Shinobi Origins
+	["10774788635"] = { Id = "6a3d39c06fda8224", Free = "d6aaa0321d8c49bd", Keyless = false }, -- Sneaky Thief
 	["8172250815"] = { Id = "7c60f067f2d65107", Free = "a9762cd8be3e15e6", Keyless = false }, -- STAND OUT
 	["8855122904"] = { Id = "2f5d7686e6228ab9", Free = "717c68564c6b369a", Keyless = false }, -- Teamfight Tactics: Spatula Smackdown
 	["10563114921"] = { Id = "d3b0a2eaf4a1522a", Free = "3d53af9f249bad30", Keyless = false }, -- Steal An Egg
