@@ -167,6 +167,7 @@ local GameList = {
 	["4777817887"] = { Id = "cf1e81c5fb14d3bc", Keyless = false }, -- Blade Ball
 	["994732206"] = { Id = "ce2e40f0bc2b1720", Free = "dcb3340c6c1dff26", Keyless = false }, -- Blox Fruits
 	["1946714362"] = { Id = "2f231342cca70549", Free = "10f53fedc5a59b44", Keyless = false }, -- Bloodlines
+	["10771959469"] = { Id = "278ac9e4394962d5", Free = "e5b23de031048eda", Keyless = false }, -- CALAMITY
 	["10767386157"] = { Id = "22068f1924bfbd48", Free = "4af56eb42423f566", Keyless = false }, -- Chop A Forest
 	["10787596341"] = { Id = "090ae251f494564b", Free = "3c2b9aea4b004479", Keyless = false }, -- Five Nights TD Legacy
 	["648454481"] = { Id = "a873ec9f40a25c5c", Keyless = false }, -- Grand Piece Online
